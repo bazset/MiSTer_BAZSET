@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <misterromdescription>
-  <name>Mug Smashers (B202 Test)</name>
+  <name>Mug Smashers (B205 Test)</name>
   <setname>mugsmash</setname>
   <rbf>Arcade-MugSmashers</rbf>
   <rom index="0" zip="mugsmash.zip" md5="none">
