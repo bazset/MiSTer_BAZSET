@@ -44,7 +44,7 @@ The custom database is generated automatically. See the [official custom databas
 <td width="33%" align="center"><a href="https://github.com/bazset/MiSTer_BAZSET/blob/main/_Arcade/_BAZSET/Dragon%20Gun%20%28US%29.mra"><img src="https://bazset.github.io/assets/workshop-marquees/dragongunus.webp" alt="Dragon Gun" width="100%"></a><br><sub><b>Dragon Gun</b></sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="https://github.com/bazset/MiSTer_BAZSET/blob/main/_Arcade/_BAZSET/Space%20Gun%20%28World%29.mra"><img src="https://bazset.github.io/assets/workshop-marquees/spacegunworld.webp" alt="Space Gun" width="100%"></a><br><sub><b>Space Gun</b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/bazset/MiSTer_BAZSET/blob/main/_Arcade/_BAZSET/Space%20Gun%20%28World%29.mra"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/readme/spacegun.jpg" alt="Space Gun" width="100%"></a><br><sub><b>Space Gun</b></sub></td>
 <td width="33%" align="center"><a href="https://github.com/bazset/MiSTer_BAZSET/blob/main/_Arcade/_BAZSET/Chase%20HQ%20%28World%29.mra"><img src="https://bazset.github.io/assets/workshop-marquees/chasehqworld.webp" alt="Chase H.Q." width="100%"></a><br><sub><b>Chase H.Q.</b></sub></td>
 <td width="33%" align="center"><a href="https://github.com/bazset/MiSTer_BAZSET/blob/main/_Arcade/_BAZSET/Night%20Striker%20%28World%29.mra"><img src="https://bazset.github.io/assets/workshop-marquees/nightstrikerworld.webp" alt="Night Striker" width="100%"></a><br><sub><b>Night Striker</b></sub></td>
 </tr>
