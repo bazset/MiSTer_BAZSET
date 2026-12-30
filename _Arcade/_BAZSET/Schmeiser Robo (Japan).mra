@@ -1,0 +1,49 @@
+<misterromdescription>
+  <name>Schmeiser Robo (Japan)</name>
+  <setname>schmeisr</setname>
+  <mameversion>0289</mameversion><year>1993</year>
+  <manufacturer>Hot-B</manufacturer><players>2</players>
+  <rotation>horizontal</rotation><joystick>8</joystick>
+  <rbf>Arcade-SchmeiserRobo</rbf>
+  <region>Japan</region>
+  <rom index="0" zip="schmeisr.zip" md5="None">
+        <part>20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+        <interleave output="32">
+      <part name="sr004.19a" crc="e25434a1" map="0021"/>
+      <part name="sr009.19d" crc="7b9d982f" map="2100"/>
+    </interleave>
+    <interleave output="32">
+      <part name="sr005.20a" crc="1630033b" map="0021"/>
+      <part name="sr010.20d" crc="6e9e5352" map="2100"/>
+    </interleave>
+        <part repeat="0x100000">FF</part>
+        <part name="sr013.18p" crc="4ac00cbb"/>
+        <interleave output="32">
+      <part name="sr007.17d" crc="886f80c7" map="0021"/>
+      <part name="sr008.18d" crc="a74cbc90" map="2100"/>
+    </interleave>
+        <interleave output="16">
+      <part name="sr001j.8a" crc="ed31f3ff" map="01"/>
+      <part name="sr006j.8d" crc="9e9cfa5d" map="10"/>
+    </interleave>
+        <part name="sr012.15p" crc="38843d4d"/>
+        <part name="sr011.14p" crc="81805616"/>
+        <interleave output="32">
+      <part name="sr002-74.9a" crc="97e15c7b" map="0021" offset="0" length="0x20000"/>
+      <part name="sr003-74.11a" crc="ea367971" map="2100" offset="0" length="0x20000"/>
+    </interleave>
+        <interleave output="32">
+      <part name="sr002-74.9a" crc="97e15c7b" map="0021"/>
+      <part name="sr003-74.11a" crc="ea367971" map="2100"/>
+    </interleave>
+      </rom>
+  <rom index="1"><part>00 FF</part></rom>
+  <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
+    <DSW/>
+    <dip name="Flip Screen" bits="0" ids="On,Off"/>
+    <dip name="Demo Sounds" bits="10" ids="Off,On"/>
+  </switches>
+  <buttons names="Punch,Kick,Special,Start,Coin,Pause" default="A,B,X,Start,Select,-" count="3"/>
+</misterromdescription>
+
+
