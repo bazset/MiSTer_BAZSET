@@ -1,0 +1,40 @@
+<misterromdescription>
+  <name>Gigas Mark II</name>
+  <setname>gigasm2</setname>
+  <rbf>Arcade-nihon</rbf>
+  <mameversion>0289</mameversion>
+  <year>1986</year>
+  <manufacturer>Nihon System</manufacturer>
+  <rotation>vertical (ccw)</rotation>
+  <buttons names="Button 1,Button 2,Start,Coin,Pause" default="A,B,Start,Select,L"/>
+  <switches default="3F,FF,FF" base="0">
+    <dip bits="0" name="Lives" ids="5,3"/>
+    <dip bits="1,2" name="Bonus Life" ids="20k only,20k 60k,30k 90k every 90k,20k 60k every 60k"/>
+    <dip bits="3,4" name="Difficulty" ids="Hardest,Hard,Normal,Easy"/>
+    <dip bits="5" name="Continue" ids="No,Yes"/>
+    <dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+    <dip bits="8,11" name="Coin A" ids="5C 1Cr,2C 5Cr,3C 5Cr,1C 4Cr,4C 3Cr,2C 1Cr,3C 2Cr,1C 2Cr,4C 5Cr,2C 3Cr,3C 4Cr,1C 3Cr,4C 1Cr,1C 5Cr,3C 1Cr,1C 1Cr"/>
+    <dip bits="12,15" name="Coin B" ids="5C 1Cr,2C 5Cr,3C 5Cr,1C 4Cr,4C 3Cr,2C 1Cr,3C 2Cr,1C 2Cr,4C 5Cr,2C 3Cr,3C 4Cr,1C 3Cr,4C 1Cr,1C 5Cr,3C 1Cr,1C 1Cr"/>
+  </switches>
+  <rom index="1"><part>12</part></rom>
+  <rom index="0" zip="gigasm2.zip" md5="None">
+    <part name="18.8n" crc="32e83d80"/>
+    <part name="17.8r" crc="460dadd2"/>
+    <part repeat="0x4000">FF</part>
+    <part repeat="0x8000">FF</part>
+    <part name="14.3k" crc="20b3405f"/>
+    <part name="15.3h" crc="d04ecfa8"/>
+    <part name="16.3g" crc="33776801"/>
+    <part name="11.3p" crc="f64cbd1e"/>
+    <part name="13.3l" crc="c228df19"/>
+    <part name="12.3n" crc="a6ad9ce2"/>
+    <part name="tbp24s10n.3a" crc="a784e71f"/>
+    <part name="tbp24s10n.4d" crc="376df30c"/>
+    <part name="tbp24s10n.4a" crc="4edff5bd"/>
+    <part name="tbp24s10n.3d" crc="fe201a4e"/>
+    <part name="tbp24s10n.3b" crc="5796cc4a"/>
+    <part name="tbp24s10n.3c" crc="28b5ee4c"/>
+    <part repeat="0x200">FF</part>
+    <part name="317-5002.key" crc="86a7e5f6"/>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,43 @@
+<misterromdescription>
+  <name>Perfect Billiard</name>
+  <setname>pbillrd</setname>
+  <rbf>Arcade-nihon</rbf>
+  <mameversion>0289</mameversion>
+  <year>1987</year>
+  <manufacturer>Nihon System</manufacturer>
+  <rotation>horizontal</rotation>
+  <buttons names="Button 1,Button 2,Start,Coin,Pause" default="A,B,Start,Select,L"/>
+  <switches default="1F,FF,FF" base="0">
+    <dip bits="0" name="Balls" ids="5,3"/>
+    <dip bits="1,2" name="Bonus Ball" ids="20k only,20k 60k,30k 80k,10k 30k 50k"/>
+    <dip bits="4" name="Continue" ids="No,Yes"/>
+    <dip bits="5" name="Shot" ids="2,3"/>
+    <dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+    <dip bits="8,11" name="Coin A" ids="5C 1Cr,2C 5Cr,3C 5Cr,1C 4Cr,4C 3Cr,2C 1Cr,3C 2Cr,1C 2Cr,4C 5Cr,2C 3Cr,3C 4Cr,1C 3Cr,4C 1Cr,1C 5Cr,3C 1Cr,1C 1Cr"/>
+    <dip bits="12,15" name="Coin B" ids="5C 1Cr,2C 5Cr,3C 5Cr,1C 4Cr,4C 3Cr,2C 1Cr,3C 2Cr,1C 2Cr,4C 5Cr,2C 3Cr,3C 4Cr,1C 3Cr,4C 1Cr,1C 5Cr,3C 1Cr,1C 1Cr"/>
+  </switches>
+  <rom index="1"><part>01</part></rom>
+  <rom index="0" zip="pbillrd.zip" md5="None">
+    <part name="pb.18" crc="9e6275ac"/>
+    <part name="pb.7" crc="dd438431"/>
+    <part name="pb.9" crc="089ce80a"/>
+    <part repeat="0x8000">FF</part>
+    <part name="pb.4" crc="2f4d4dd3"/>
+    <part name="pb.5" crc="9dfccbd3"/>
+    <part name="pb.6" crc="b5c3f6f6"/>
+    <part name="10619.3r" crc="3296b9d9"/>
+    <part repeat="0x2000">FF</part>
+    <part name="10621.3m" crc="3dca8e4b"/>
+    <part repeat="0x2000">FF</part>
+    <part name="10620.3n" crc="ee76b079"/>
+    <part repeat="0x2000">FF</part>
+    <part name="82s129.3a" crc="44802169"/>
+    <part name="82s129.4d" crc="69ca07cc"/>
+    <part name="82s129.4a" crc="145f950a"/>
+    <part name="82s129.3d" crc="43d24e17"/>
+    <part name="82s129.3b" crc="7fdc872c"/>
+    <part name="82s129.3c" crc="cc1657e5"/>
+    <part repeat="0x200">FF</part>
+    <part repeat="0x2000">FF</part>
+  </rom>
+</misterromdescription>

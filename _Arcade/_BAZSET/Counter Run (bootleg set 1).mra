@@ -1,0 +1,39 @@
+<misterromdescription>
+  <name>Counter Run (bootleg set 1)</name>
+  <setname>countrunb</setname>
+  <rbf>Arcade-nihon</rbf>
+  <mameversion>0289</mameversion>
+  <year>1988</year>
+  <manufacturer>Nihon System</manufacturer>
+  <rotation>horizontal</rotation>
+  <buttons names="Button 1,Button 2,Start,Coin,Pause" default="A,B,Start,Select,L"/>
+  <switches default="BF,FF,FE" base="0">
+    <dip bits="0" name="Lives" ids="2,3"/>
+    <dip bits="1,2" name="Bonus Life" ids="20k only,30k 80k every 80k,20k 60k,20k 60k every 60k"/>
+    <dip bits="3,4" name="Difficulty" ids="Hardest,Hard,Normal,Easy"/>
+    <dip bits="5" name="Continue" ids="No,Yes"/>
+    <dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+    <dip bits="7" name="Flip Screen" ids="On,Off"/>
+    <dip bits="8,11" name="Coin A" ids="5C 1Cr,2C 5Cr,3C 5Cr,1C 4Cr,4C 3Cr,2C 1Cr,3C 2Cr,1C 2Cr,4C 5Cr,2C 3Cr,3C 4Cr,1C 3Cr,4C 1Cr,1C 5Cr,3C 1Cr,1C 1Cr"/>
+    <dip bits="12,15" name="Coin B" ids="5C 1Cr,2C 5Cr,3C 5Cr,1C 4Cr,1C 25Cr,2C 1Cr,3C 2Cr,1C 2Cr,1C 50Cr,2C 3Cr,3C 4Cr,1C 3Cr,1C 10Cr,1C 5Cr,3C 1Cr,1C 1Cr"/>
+  </switches>
+  <rom index="1"><part>00</part></rom>
+  <rom index="0" zip="countrun.zip" md5="None">
+    <part name="countrunb/rom_cpu.bin" crc="f65639ae"/>
+    <part name="c-run.e1" crc="2c3b6f8f"/>
+    <part name="c-run.h1" crc="3385b7b5"/>
+    <part name="c-run.j1" crc="58dc148d"/>
+    <part name="c-run.l1" crc="3201f1e9"/>
+    <part name="c-run.m1" crc="1efab3b4"/>
+    <part name="c-run.p1" crc="d0bf8d42"/>
+    <part name="c-run.r1" crc="4bb4a3e3"/>
+    <part name="24s10n.8j" crc="63c114ad"/>
+    <part name="24s10n.7j" crc="d16f95cc"/>
+    <part name="24s10n.8k" crc="217db2c1"/>
+    <part name="24s10n.7k" crc="8d983949"/>
+    <part name="24s10n.8h" crc="33e87550"/>
+    <part name="24s10n.7h" crc="c77d0077"/>
+    <part repeat="0x200">FF</part>
+    <part repeat="0x2000">FF</part>
+  </rom>
+</misterromdescription>

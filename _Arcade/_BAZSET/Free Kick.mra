@@ -1,0 +1,40 @@
+<misterromdescription>
+  <name>Free Kick</name>
+  <setname>freekick</setname>
+  <rbf>Arcade-nihon</rbf>
+  <mameversion>0289</mameversion>
+  <year>1987</year>
+  <manufacturer>Nihon System</manufacturer>
+  <rotation>vertical (ccw)</rotation>
+  <buttons names="Button 1,Button 2,Start,Coin,Pause" default="A,B,Start,Select,L"/>
+  <switches default="BF,FF,FE" base="0">
+    <dip bits="0" name="Lives" ids="5,3"/>
+    <dip bits="1,2" name="Bonus Life" ids="20k only,3-4-5-6-7-80k,20k 60k,2-3-4-5-60k"/>
+    <dip bits="3,4" name="Difficulty" ids="Hardest,Hard,Normal,Easy"/>
+    <dip bits="5" name="Continue" ids="No,Yes"/>
+    <dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+    <dip bits="7" name="Flip Screen" ids="On,Off"/>
+    <dip bits="8,11" name="Coin A" ids="5C 1Cr,2C 5Cr,3C 5Cr,1C 4Cr,4C 3Cr,2C 1Cr,3C 2Cr,1C 2Cr,4C 5Cr,2C 3Cr,3C 4Cr,1C 3Cr,4C 1Cr,1C 5Cr,3C 1Cr,1C 1Cr"/>
+    <dip bits="12,15" name="Coin B" ids="5C 1Cr,2C 5Cr,3C 5Cr,1C 4Cr,1C 25Cr,2C 1Cr,3C 2Cr,1C 2Cr,1C 50Cr,2C 3Cr,3C 4Cr,1C 3Cr,1C 10Cr,1C 5Cr,3C 1Cr,1C 1Cr"/>
+  </switches>
+  <rom index="1"><part>10</part></rom>
+  <rom index="0" zip="freekick.zip" md5="None">
+    <part name="ns6201-a_1987.10_free_kick.cpu" crc="6d172850"/>
+    <part repeat="0x3000">FF</part>
+    <part name="11.1e" crc="a6030ba9"/>
+    <part name="12.1h" crc="fb82e486"/>
+    <part name="13.1j" crc="3ad78ee2"/>
+    <part name="14.1l" crc="0185695f"/>
+    <part name="15.1m" crc="0fa7c13c"/>
+    <part name="16.1p" crc="2b996e89"/>
+    <part name="17.1r" crc="e7894def"/>
+    <part name="24s10n.8j" crc="53a6bc21"/>
+    <part name="24s10n.7j" crc="38dd97d8"/>
+    <part name="24s10n.8k" crc="18e66087"/>
+    <part name="24s10n.7k" crc="bc21797a"/>
+    <part name="24s10n.8h" crc="8aac5fd0"/>
+    <part name="24s10n.7h" crc="a507f941"/>
+    <part repeat="0x200">FF</part>
+    <part repeat="0x2000">FF</part>
+  </rom>
+</misterromdescription>
